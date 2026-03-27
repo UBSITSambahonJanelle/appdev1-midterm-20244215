@@ -2,12 +2,18 @@
 
 A lightweight browser-based task management app built with Angular v21 and Bootstrap 5.
 
-## Features
-- Add, edit, delete tasks
-- Toggle task status (Pending → In Progress → Completed)
-- View task details with child route navigation
-- Priority and status color-coded badges
+# TaskFlow App
 
+Angular v21 Task Management Application
+
+Features:
+- Add Task
+- Edit Task
+- Delete Task
+- Toggle Task Completion
+- Priority Levels
+
+Created for Angular TaskFlow Project
 ## Tech Stack
 - Angular v21 (standalone components)
 - TypeScript
