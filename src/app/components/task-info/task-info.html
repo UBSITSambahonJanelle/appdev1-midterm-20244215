@@ -1,0 +1,28 @@
+<div *ngIf="task">
+    <p><strong>Description:</strong> {{ task.description }}</p>
+    <p><strong>Due Date:</strong> {{ task.dueDate }}</p>
+    <p>
+      <strong>Priority:</strong>
+      <span
+        class="badge ms-1"
+        [ngClass]="{
+          'bg-danger': task.priority === 'High',
+          'bg-warning text-dark': task.priority === 'Medium',
+          'bg-success': task.priority === 'Low'
+        }">
+        {{ task.priority }}
+      </span>
+    </p>
+    <p>
+      <strong>Status:</strong>
+      <span
+        class="badge ms-1"
+        [ngClass]="{
+          'bg-secondary': task.status === 'Pending',
+          'bg-info text-dark': task.status === 'In Progress',
+          'bg-success': task.status === 'Completed'
+        }">
+        {{ task.status }}
+      </span>
+    </p>
+  </div>

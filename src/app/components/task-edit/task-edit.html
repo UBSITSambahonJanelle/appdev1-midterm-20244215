@@ -1,0 +1,32 @@
+<div *ngIf="task">
+    <div class="mb-3">
+      <label class="form-label">Title <span class="text-danger">*</span></label>
+      <input class="form-control" [(ngModel)]="task.title" name="title" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Description</label>
+      <textarea class="form-control" [(ngModel)]="task.description" name="description" rows="3"></textarea>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Due Date</label>
+      <input type="date" class="form-control" [(ngModel)]="task.dueDate" name="dueDate">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Priority</label>
+      <select class="form-select" [(ngModel)]="task.priority" name="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Status</label>
+      <select class="form-select" [(ngModel)]="task.status" name="status">
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+    </div>
+    <button class="btn btn-primary" (click)="save()">Save Changes</button>
+    <a [routerLink]="['/tasks', task.id, 'info']" class="btn btn-secondary ms-2">Cancel</a>
+  </div>

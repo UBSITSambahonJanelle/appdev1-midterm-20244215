@@ -1,1 +1,120 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg:       #0d0c09;
+  --surface:  #131109;
+  --border:   #1e1c14;
+  --border2:  #222018;
+  --yellow:   #f5c518;
+  --text:     #e8e2d0;
+  --muted:    #5e5a4e;
+  --red:      #d97070;
+  --green:    #6daa88;
+  --blue:     #7aafc9;
+  --r:        5px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ── Navbar (Required for Part 6) ── */
+.navbar {
+  background: var(--surface) !important;
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+}
+.navbar-brand {
+  color: var(--yellow) !important;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.nav-link {
+  color: var(--muted) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--yellow) !important;
+}
+.navbar-toggler {
+  border-color: var(--border2) !important;
+  filter: invert(1); /* Makes the hamburger visible on dark bg */
+}
+
+/* ── Card ── */
+.card {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+}
+.card-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--border) !important;
+  padding: 14px 20px !important;
+}
+
+/* ── Table (Striped/Hover Required) ── */
+.table { color: var(--text) !important; }
+.table > :not(caption) > * > * {
+  background: transparent !important;
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+.table-hover > tbody > tr:hover > * {
+  background: rgba(245, 197, 24, 0.05) !important;
+}
+
+/* ── Forms & Validation ── */
+.form-control, .form-select {
+  background: #161410 !important;
+  border: 1px solid var(--border2) !important;
+  color: var(--text) !important;
+  font-size: 13px;
+}
+.form-control:focus {
+  border-color: var(--yellow) !important;
+  box-shadow: 0 0 0 0.25rem rgba(245, 197, 24, 0.1) !important;
+}
+/* For "Excellent" validation alerts */
+.invalid-feedback {
+  color: var(--red) !important;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* ── Badges ── */
+.badge {
+  font-size: 10px;
+  text-transform: uppercase;
+  padding: 0.35em 0.65em;
+}
+.bg-danger  { background: rgba(217, 112, 112, 0.15) !important; color: var(--red) !important; }
+.bg-warning { background: rgba(245, 197, 24, 0.15) !important; color: var(--yellow) !important; }
+.bg-success { background: rgba(109, 170, 136, 0.15) !important; color: var(--green) !important; }
+
+/* ── Buttons ── */
+.btn-primary {
+  background: var(--yellow) !important;
+  border: none !important;
+  color: var(--bg) !important;
+  font-weight: 700;
+}
+.btn-primary:hover { opacity: 0.9; }
+
+/* ── Responsiveness Utility ── */
+@media (max-width: 375px) {
+  .tf-row { flex-direction: column; gap: 4px; }
+  .tf-label { min-width: auto; }
+  .container { padding-left: 20px; padding-right: 20px; }
+}
