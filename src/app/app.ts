@@ -11,4 +11,4 @@ import { NavbarComponent } from './components/navbar/navbar';
 })
 export class AppComponent {
   title = 'TaskFlow';
-}
+} // TaskFlow Angular v21 - Task Management Application
